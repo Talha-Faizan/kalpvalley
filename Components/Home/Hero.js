@@ -6,7 +6,7 @@ const Hero = () => {
     <div className="w-full px-4 sm:px-8 md:px-16 py-12 md:py-20 max-sm:pt-20">
       <div className="relative w-full aspect-video rounded-2xl overflow-hidden">
         <Image
-          src="/hero.png"
+          src="/Hero.png"
           alt="Hero Image"
           fill
           priority
